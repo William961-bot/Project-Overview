@@ -15,7 +15,7 @@ MAIN_OBJS   = main.o
 TEST_OBJS   = test.o
 
 # Level for valgrind testing
-TEST_LEVEL  = level1.lvl
+TEST_LEVEL  = sokoban/level1.lvl
 
 .PHONY: all clean lint run-tests valgrind valgrind-test
 

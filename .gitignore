@@ -1,0 +1,23 @@
+# Build output
+*.o
+*.a
+/ps0/sfml-app
+/ps1a/test
+/ps1b/PhotoMagic
+/ps1b/test
+/ps2/Triangle
+/ps3a/NBody
+/ps3a/test
+/ps3b/NBody
+/ps3b/test
+/ps4a/Sokoban
+/ps4b/Sokoban
+/ps4b/test
+/ps5/EDistance
+/ps5/test
+/ps6/TextWriter
+/ps6/test
+/ps7/ps7
+
+# PS7 input logs and generated reports
+/ps7/logs/

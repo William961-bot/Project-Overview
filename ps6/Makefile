@@ -14,7 +14,7 @@ MAIN_OBJS   = TextWriter.o
 TEST_OBJS   = test.o
 
 # Test input file
-TEST_INPUT  = romeo.txt
+TEST_INPUT  = romeo-prologue.txt
 
 .PHONY: all clean lint run-tests valgrind valgrind-test
 

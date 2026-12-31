@@ -5,7 +5,7 @@
 #include "Sokoban.hpp"
 
 int main(int argc, char* argv[]) {
-    std::string levelFile = "level1.lvl";
+    std::string levelFile = "sokoban/level1.lvl";
     SB::Sokoban sokoban(levelFile);
 
     // Create window with the appropriate size

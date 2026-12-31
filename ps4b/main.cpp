@@ -7,7 +7,7 @@
 
 int main(int argc, char* argv[]) {
     // Default level or use command line argument
-    std::string levelFile = (argc > 1) ? argv[1] : "level1.lvl";
+    std::string levelFile = (argc > 1) ? argv[1] : "sokoban/level1.lvl";
 
     // Add sokoban/ prefix if needed
     if (levelFile.find("sokoban/") != 0) {
@@ -32,7 +32,7 @@ int main(int argc, char* argv[]) {
 
         // Load the win image from file
         sf::Texture winTexture;
-        if (!winTexture.loadFromFile("/home/william/ps4b/you win.png")) {
+        if (!winTexture.loadFromFile("you win.png")) {
             std::cerr << "Error: Could not load 'you win.png' file." << std::endl;
         }
 
