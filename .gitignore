@@ -1,23 +1,23 @@
 # Build output
 *.o
 *.a
-/ps0/sfml-app
-/ps1a/test
-/ps1b/PhotoMagic
-/ps1b/test
-/ps2/Triangle
-/ps3a/NBody
-/ps3a/test
-/ps3b/NBody
-/ps3b/test
-/ps4a/Sokoban
-/ps4b/Sokoban
-/ps4b/test
-/ps5/EDistance
-/ps5/test
-/ps6/TextWriter
-/ps6/test
-/ps7/ps7
+/ps0-aura-farming-game/sfml-app
+/ps1a-lfsr/test
+/ps1b-photomagic/PhotoMagic
+/ps1b-photomagic/test
+/ps2-triangle-fractal/Triangle
+/ps3a-solar-system-display/NBody
+/ps3a-solar-system-display/test
+/ps3b-solar-system-simulation/NBody
+/ps3b-solar-system-simulation/test
+/ps4a-sokoban-display/Sokoban
+/ps4b-sokoban-game/Sokoban
+/ps4b-sokoban-game/test
+/ps5-dna-alignment/EDistance
+/ps5-dna-alignment/test
+/ps6-text-generator/TextWriter
+/ps6-text-generator/test
+/ps7-log-parser/ps7
 
 # PS7 input logs and generated reports
-/ps7/logs/
+/ps7-log-parser/logs/
