@@ -1,6 +1,6 @@
-# Computing IV Project Portfolio
+# C++ Project Portfolio
 
-C++ projects by William Nosike for Computing IV, Spring 2025. They cover graphics, simulation, games, dynamic programming, text generation and log parsing.
+A collection of C++ projects covering graphics, simulation, games, dynamic programming, text generation and log parsing.
 
 The full write-up, with design notes and code listings, is in [Portfolio.pdf](Portfolio.pdf).
 
@@ -20,7 +20,7 @@ The full write-up, with design notes and code listings, is in [Portfolio.pdf](Po
 | [ps6-text-generator](ps6-text-generator) | RandWriter | Generates text in the style of its input using a Markov model |
 | [ps7-log-parser](ps7-log-parser) | Kronos Log Parser | Finds device boots in a log file and reports how long each took |
 
-PS2 and PS5 were made with Jordan Charlot.
+PS2 and PS5 were made with a partner.
 
 ## Build
 
